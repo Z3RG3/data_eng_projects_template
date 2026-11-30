@@ -3,6 +3,8 @@ x-airflow-common:
   &airflow-common
   build:
     context: ./containers/airflow/
+  env_file:
+    - .env
   environment:
     &airflow-common-env
     AIRFLOW__CORE__EXECUTOR: LocalExecutor
